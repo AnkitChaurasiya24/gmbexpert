@@ -1,5 +1,5 @@
 /**
- * Google Business Management Services By Ankit
+ * GMB Services by Ankit Chaurasiya
  * Single-Page Landing Page Core JavaScript
  * 
  * Features:
@@ -297,7 +297,7 @@ function initContactForm() {
     const message = msgEl ? msgEl.value.trim() : '';
 
     // Construct formatted WhatsApp message
-    let waText = `Hi Ankit, I would like to request a Google Business Profile consultation.\n\n`;
+    let waText = `Hi Ankit Chaurasiya, I would like to request a Google Business Profile consultation with GMB Services by Ankit Chaurasiya.\n\n`;
     waText += `*Full Name:* ${name}\n`;
     waText += `*Business Name:* ${bizName}\n`;
     waText += `*Phone:* ${phone}\n`;

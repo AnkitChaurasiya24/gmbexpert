@@ -55,7 +55,7 @@
     <rect width="280" height="60" rx="12" fill="#FFFFFF" stroke="#E2E8F0" />
     <rect x="15" y="15" width="30" height="30" rx="6" fill="#246BFE" />
     <text x="30" y="35" font-family="system-ui, sans-serif" font-weight="800" font-size="14" fill="#FFFFFF" text-anchor="middle">#1</text>
-    <text x="60" y="32" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#101D35">Local 3-Pack Top Placement</text>
+    <text x="60" y="32" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#101D35">Local 3-Pack Visibility Focus</text>
     <text x="60" y="47" font-family="system-ui, sans-serif" font-size="10" fill="#64748B">Targeted Search Radius &amp; Local Citations</text>
   </g>
 </svg>

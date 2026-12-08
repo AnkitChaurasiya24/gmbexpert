@@ -33,8 +33,8 @@
     <!-- Calls & Discovery -->
     <rect width="240" height="130" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" />
     <text x="20" y="32" font-family="system-ui, sans-serif" font-size="12" fill="#94A3B8">Customer Enquiries &amp; Calls</text>
-    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="38" font-weight="800" fill="#34D399">+184%</text>
-    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">vs previous 90-day baseline</text>
+    <text x="20" y="75" font-family="system-ui, sans-serif" font-size="32" font-weight="800" fill="#34D399">Tracked</text>
+    <text x="20" y="105" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Illustrative action monitoring view</text>
   </g>
 
   <!-- Audit Checklist Tags -->
