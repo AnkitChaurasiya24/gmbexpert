@@ -481,8 +481,8 @@ ul, ol {
 }
 
 .brand-logo-img {
-  width: 48px;
-  height: 48px;
+  width: 68px;
+  height: 68px;
   border-radius: var(--radius-sm);
   object-fit: contain;
 }
